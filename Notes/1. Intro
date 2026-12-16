@@ -89,3 +89,28 @@ Core
 - Governance troubleshooting
 
 Some advanced capabilities have additional licensing, configuration or platform prerequisites. We'll verify availability in your workspace before implementing them.
+
+
+Our implementation commitment
+README capability	What we'll do
+Metastore & catalogs	Implement supported functionality
+Schema management	Implement
+Managed & external tables	Implement supported functionality
+Storage credentials & external locations	Implement or document platform limitations
+Users, groups & RBAC	Implement supported permissions; document account-level setup
+Row filters & column masks	Implement where supported
+Dynamic views & governed tags	Implement where supported
+Bronze, Silver & Gold	Build a working pipeline
+Views, functions & materialized views	Implement supported objects
+Streaming tables	Implement or demonstrate supported alternatives
+Lineage & audit logs	Demonstrate using available system tables
+Delta Sharing & Clean Rooms	Implement where available; otherwise document architecture and configuration
+Lakehouse Federation	Demonstrate where supported
+Performance optimization	Implement practical optimization examples
+Migration	Build migration scripts and validation
+CI/CD & Databricks Asset Bundles	Build and test the deployment workflow
+How we'll handle limitations
+We'll classify each feature as:
+1. Implemented: Actually created and tested in Databricks.
+2. Demonstrated: Working example using an available alternative.
+3. Documented: Enterprise configuration and deployment steps, where Free Edition prevents implementation.
