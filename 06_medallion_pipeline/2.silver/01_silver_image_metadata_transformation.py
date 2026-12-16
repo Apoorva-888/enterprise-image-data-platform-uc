@@ -92,3 +92,8 @@ silver_final_df.write \
     .saveAsTable(TARGET_TABLE)
 
 print(f"Silver table successfully created: {TARGET_TABLE}")
+
+
+
+##Important: 
+# silver_final_df is a PySpark DataFrame in memory. The persistent Unity Catalog table is image_platform_dev.silver.clean_image_metadata.
