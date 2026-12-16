@@ -1,0 +1,91 @@
+1. Complete Unity Catalog implementation scope
+Here is the scope I recommend.
+1.1 Unity Catalog feature coverage
+We'll cover the following areas.
+A. Metastore and namespace management
+Core
+- Unity Catalog metastore architecture
+- Metastore assignment to workspaces
+- Catalog creation and management
+- Schema creation and management
+- Three-level namespace
+- Catalog and schema ownership
+- Environment isolation (Dev, Staging, Prod)
+B. Storage management
+Core
+- Managed tables
+- External tables
+- Managed storage locations
+- Storage credentials
+- External locations
+- Storage access using Azure managed identities
+- Unity Catalog volumes (managed and external)
+- File access and governance
+C. Identity and access management
+Core
+- Users
+- Groups
+- Service principals
+- Account-level identity management
+- Microsoft Entra ID group provisioning
+- Group-based RBAC
+- Privileges and grants
+- Ownership and transfer of ownership
+- Inheritance of privileges
+- Workspace-catalog bindings
+- Least-privilege security
+D. Data governance and security
+Core
+- Row filters
+- Column masks
+- Dynamic views
+- Governed tags
+- ABAC (Attribute-Based Access Control)
+- Data classification
+- Sensitive data protection
+- Secure sharing of data
+- Permission auditing
+E. Data objects and advanced capabilities
+Advanced
+- Delta tables
+- Views
+- Materialized views
+- Streaming tables
+- SQL functions
+- Python UDFs
+- Registered ML models
+- Feature engineering integration
+- Connections
+- Foreign catalogs
+- Lakehouse Federation
+F. Monitoring and observability
+Core
+- Table lineage
+- Column-level lineage
+- Notebook and job lineage
+- Audit system tables
+- Access monitoring
+- Metadata discovery
+- Information schema
+- Data usage monitoring
+G. Data sharing and collaboration
+Advanced
+- Delta Sharing
+- Providers and recipients
+- Shares
+- Secure external data sharing
+- Unity Catalog-enabled collaboration
+- Clean Rooms
+H. Performance and operations
+Core
+- Predictive optimization
+- Table maintenance
+- OPTIMIZE and VACUUM
+- Statistics and data skipping
+- Schema evolution
+- Table constraints
+- Catalog migration
+- Hive Metastore migration
+- Governance troubleshooting
+
+Some advanced capabilities have additional licensing, configuration or platform prerequisites. We'll verify availability in your workspace before implementing them.
