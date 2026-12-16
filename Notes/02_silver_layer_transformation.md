@@ -56,8 +56,8 @@ The transformation pipeline includes:
 
 | File | Purpose |
 |---|---|
-| `06_medallion_pipeline/silver/01_silver_image_metadata_transformation.py` | Silver transformation and Delta table write |
-| `06_medallion_pipeline/silver/02_silver_table_validation.sql` | Silver table and data-quality validation |
+| `06_medallion_pipeline/2.silver/01_silver_image_metadata_transformation.py` | Silver transformation and Delta table write |
+| `06_medallion_pipeline/2.silver/02_silver_table_validation.sql` | Silver table and data-quality validation |
 
 ## 7. Implementation Status
 

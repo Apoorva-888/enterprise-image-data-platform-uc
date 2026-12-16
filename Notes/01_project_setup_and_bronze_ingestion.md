@@ -98,7 +98,7 @@ The table stores raw image metadata from multiple client applications.
 
 Created the PySpark source file:
 
-`06_medallion_pipeline/bronze/01_bronze_image_metadata_ingestion.py`
+`06_medallion_pipeline/1.bronze/01_bronze_image_metadata_ingestion.py`
 
 ### 5.1 Pipeline Initialization
 
